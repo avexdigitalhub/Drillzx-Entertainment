@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Drillzx Entertainment — movies, music, events, advertising and business in Abuja.">
+  <meta name="theme-color" content="#08090e">
+  <title>Drillzx Entertainment | Watch • Enjoy • Be Entertained</title>
+  <link rel="icon" href="drillzx-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Drillzx Entertainment home"><img src="drillzx-logo.jpg" alt="Drillzx Entertainment logo"></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#home">⌂ <span>Home</span></a>
+      <a href="#videos">▣ <span>Movies</span></a>
+      <a href="#videos">▣ <span>Series</span></a>
+      <a href="#videos">♫ <span>Music</span></a>
+      <a href="#services">▦ <span>Events</span></a>
+      <a href="#updates">▤ <span>News</span></a>
+      <a href="#about">♙ <span>About</span></a>
+    </nav>
+    <label class="search-box"><span>⌕</span><input id="siteSearch" type="search" placeholder="Search videos..." aria-label="Search videos"></label>
+    <a class="subscribe-btn" href="#updates">✦ Subscribe</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-copy">
+        <span class="pill">✦ Entertainment </span>
+        <h1>Entertainment That Moves  <br><em> You</em></h1>
+        <p>Discover exciting videos, trending music, unforgettable events and fresh entertainment — all in one place.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-orange" href="#videos">▶ Watch Videos</a>
+          <a class="btn btn-outline" href="#services">Explore More <b>→</b></a>
+        </div>
+      </div>
+      <div class="hero-stamp"><span>DRILLZX</span><b>ENTERTAINMENT</b><small>ABUJA · NIGERIA</small></div>
+    </section>
+
+    <section class="quick-cats" aria-label="Entertainment categories">
+      <a href="#videos"><i class="cat-pink">◉</i><b>Movies</b></a>
+      <a href="#videos"><i class="cat-blue">▣</i><b>Series</b></a>
+      <a href="#videos"><i class="cat-orange">♫</i><b>Music</b></a>
+      <a href="#services"><i class="cat-blue">▦</i><b>Events</b></a>
+      <a href="#about"><i class="cat-orange">★</i><b>Celebrities</b></a>
+      <a href="#services"><i class="cat-blue">♟</i><b>Promotions</b></a>
+      <a href="#updates"><i class="cat-orange">🏆</i><b>Updates</b></a>
+      <a href="#services"><i class="cat-blue">⠿</i><b>More</b></a>
+    </section>
+
+    <section class="releases content-width" id="videos">
+      <div class="section-heading">
+        <div><span class="section-kicker">WATCH SOMETHING GREAT</span><h2>Latest <em>Releases</em></h2></div>
+        <span class="section-note">Handpicked entertainment for you <b>✦</b></span>
+      </div>
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-title="Action Highlights">
+          <button class="video-thumb" data-video="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" data-title="Action Highlights" aria-label="Play Action Highlights">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=85" alt="Cinema screen and movie atmosphere" loading="lazy"><span class="play">▶</span><span class="duration">PLAY VIDEO</span>
+          </button>
+          <h3>Action Highlights</h3><p>Movie • Featured video</p>
+        </article>
+        <article class="video-card" data-title="Love & Life">
+          <button class="video-thumb" data-video="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" data-title="Love & Life" aria-label="Play Love and Life">
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=85" alt="Romantic couple together" loading="lazy"><span class="play">▶</span><span class="duration">PLAY VIDEO</span>
+          </button>
+          <h3>Love &amp; Life</h3><p>Series • Featured video</p>
+        </article>
+        <article class="video-card" data-title="The Future">
+          <button class="video-thumb" data-video="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" data-title="The Future" aria-label="Play The Future">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=85" alt="Futuristic city skyline" loading="lazy"><span class="play">▶</span><span class="duration">PLAY VIDEO</span>
+          </button>
+          <h3>The Future</h3><p>Entertainment • Featured video</p>
+        </article>
+        <article class="video-card" data-title="Family Moments">
+          <button class="video-thumb" data-video="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4" data-title="Family Moments" aria-label="Play Family Moments">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85" alt="Family enjoying time together" loading="lazy"><span class="play">▶</span><span class="duration">PLAY VIDEO</span>
+          </button>
+          <h3>Family Moments</h3><p>Series • Featured video</p>
+        </article>
+        <article class="video-card" data-title="Music Forever">
+          <button class="video-thumb" data-video="https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" data-title="Music Forever" aria-label="Play Music Forever">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=85" alt="Crowd at a live music concert" loading="lazy"><span class="play">▶</span><span class="duration">PLAY VIDEO</span>
+          </button>
+          <h3>Music Forever</h3><p>Music • Featured video</p>
+        </article>
+      </div>
+      <p class="search-empty" id="searchEmpty" hidden>No videos match your search. Try another title.</p>
+    </section>
+
+    <section class="services content-width" id="services">
+      <div class="section-heading"><div><span class="section-kicker">MORE FROM DRILLZX</span><h2>Entertainment <em>and beyond.</em></h2></div></div>
+      <div class="service-grid">
+        <article><span>01</span><div class="service-icon">▶</div><h3>Entertainment</h3><p>Creative content, entertainment experiences and memorable moments.</p></article>
+        <article><span>02</span><div class="service-icon">✦</div><h3>Advertising</h3><p>Promote your brand, product or event and connect with your audience.</p></article>
+        <article><span>03</span><div class="service-icon">↗</div><h3>Business</h3><p>Collaborations and creative opportunities that help businesses grow.</p></article>
+      </div>
+    </section>
+
+    <section class="newsletter" id="updates">
+      <div class="mail-icon">✉</div><div class="newsletter-copy"><h2>Stay Updated!</h2><p>Get the latest entertainment news and updates.</p></div>
+      <form id="subscribeForm"><input type="email" id="subscriberEmail" placeholder="Enter your email address" aria-label="Email address" required><button type="submit">Subscribe</button></form>
+      <p class="subscribe-feedback" id="subscribeFeedback" aria-live="polite"></p>
+    </section>
+
+    <section class="about content-width" id="about">
+      <div><span class="section-kicker">WHO WE ARE</span><h2>Welcome to <em>Drillzx Entertainment.</em></h2></div>
+      <p>Based in Abuja, Nigeria, Drillzx Entertainment brings entertainment, advertising and business together. We are passionate about creativity, connection and experiences that people remember.</p>
+      <a class="contact-link" href="https://wa.me/2348144871488" target="_blank" rel="noopener">Work with us <b>↗</b></a>
+    </section>
+  </main>
+
+
+<section class="feature-hub content-width" id="community">
+ <div class="section-heading"><div><span class="section-kicker">INTERACTIVE ENTERTAINMENT</span><h2>More ways to <em>enjoy Drillzx.</em></h2></div></div>
+ <div class="feature-grid">
+  <article class="feature-panel"><h3>♡ Likes & Comments</h3><p class="muted-small">React to featured videos and join the conversation.</p><div id="communityVideoList"></div>
+   <form id="commentForm" class="stack-form"><label>Video<select id="commentVideo"><option>Action Highlights</option><option>Love & Life</option><option>The Future</option><option>Family Moments</option><option>Music Forever</option></select></label><label>Comment<textarea id="commentText" rows="2" maxlength="400" required placeholder="Write a comment..."></textarea></label><button class="small-action">Post comment</button></form><div id="commentFeed"></div>
+  </article>
+  <article class="feature-panel" id="downloads"><h3>⇩ Music Downloads</h3><p class="muted-small">Demo MP3 downloads — replace with music Drillzx owns or is licensed to distribute.</p><div class="download-list"><p>Sample Music Track 01 <a class="small-action" href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" download>Download</a></p><p>Sample Music Track 02 <a class="small-action" href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" download>Download</a></p></div></article>
+  <article class="feature-panel" id="premium"><h3>♛ Premium Subscription</h3><div class="plan-card"><b>DRILLZX VIP</b><h2>₦2,500 <small>/ month</small></h2><p>VIP membership plan for exclusive content when enabled.</p><button class="small-action payment-button" type="button">Subscribe / Pay</button></div><p class="fine-print">Payments require Paystack or Flutterwave plus secure server-side verification.</p></article>
+  <article class="feature-panel" id="live"><h3>● Live Streaming</h3><div class="live-placeholder"><b>DRILLZX LIVE BROADCAST</b><span>Live player appears here when connected to a streaming provider.</span></div><button class="small-action" id="liveInfo" type="button">Streaming setup information</button><p id="liveHelp" hidden class="fine-print">Connect YouTube Live, Vimeo or an HLS provider and add its authorised player embed URL.</p></article>
+  <article class="feature-panel" id="events-booking"><h3>▦ Event Ticket Booking</h3><form id="ticketForm" class="stack-form"><label>Event<select id="eventName"><option>Drillzx Entertainment Live</option><option>Music & Culture Night</option><option>Business and Creative Meetup</option></select></label><label>Full name<input id="ticketName" required></label><label>Phone<input id="ticketPhone" type="tel" required></label><label>Number of tickets<input id="ticketQty" type="number" min="1" max="10" value="1" required></label><button class="small-action">Request tickets</button></form><p class="fine-print">Requests are stored in this browser preview only; no paid ticket is issued.</p><div id="ticketFeedback"></div></article>
+  <article class="feature-panel" id="advertising"><h3>✦ Advertising Enquiries</h3><form id="adForm" class="stack-form"><label>Business / contact name<input id="advertiserName" required></label><label>Promotion type<select id="advertType"><option>Website banner advert</option><option>Sponsored video</option><option>Event promotion</option><option>Social media campaign</option></select></label><label>Phone or email<input id="advertContact" required></label><button class="small-action">Send advert enquiry</button></form><div id="adFeedback"></div></article>
+ </div>
+</section>
+<section class="admin-area content-width" id="admin"><div class="section-heading"><div><span class="section-kicker">SITE MANAGEMENT</span><h2>Admin <em>Dashboard</em></h2></div></div>
+ <div class="admin-warning">Preview dashboard only. Changes are stored in this browser; production requires secure admin access, a database and cloud storage.</div>
+ <div class="admin-grid">
+  <form id="uploadForm" class="feature-panel stack-form"><h3>Upload a video</h3><label>Video title<input id="uploadTitle" required></label><label>Content type<select id="uploadCategory"><option>Movie</option><option>Series</option><option>Music</option><option>Entertainment</option></select></label><label>Video file<input id="uploadFile" type="file" accept="video/*" required></label><button class="small-action">Add to page preview</button><div id="uploadFeedback"></div><p class="fine-print">Local preview only; this does not publish the video online.</p></form>
+  <div class="feature-panel"><h3>Advert Placement Manager</h3><form id="bannerForm" class="stack-form"><label>Homepage banner message<input id="bannerText" placeholder="Advertise your brand with Drillzx"></label><button class="small-action">Publish banner preview</button></form><div id="bannerPreview" class="banner-preview">Your advertising message can appear here.</div><button id="clearLocalData" class="text-action" type="button">Clear local demo data</button></div>
+ </div>
+</section>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#home"><img src="drillzx-logo.jpg" alt="Drillzx Entertainment logo"><span>DRILLZX<br><b>ENTERTAINMENT</b></span></a>
+    <nav><a href="#home">Home</a><a href="#videos">Movies</a><a href="#videos">Series</a><a href="#videos">Music</a><a href="#services">Events</a><a href="#about">About</a><a href="#community">Community</a><a href="#events-booking">Tickets</a><a href="#admin">Admin</a></nav>
+    <div class="socials"><a href="https://www.youtube.com/" aria-label="YouTube">▶</a><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.instagram.com/" aria-label="Instagram">◎</a><a href="https://www.tiktok.com/" aria-label="TikTok">♪</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Drillzx Entertainment. All rights reserved.</span><span>Abuja, Nigeria · +234 814 487 1488</span><span>© AVEX DIGITAL HUB 🚀</span></div>
+  </footer>
+
+  <div class="video-modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="modal-panel"><div class="modal-head"><strong id="modalTitle">Now Playing</strong><button id="closeModal" aria-label="Close video">✕</button></div><video id="modalVideo" controls playsinline></video></div>
+  </div>
+  <script src="script.js"></script><link rel="stylesheet" href="features.css"><script src="features.js"></script>
+</body>
+</html>
